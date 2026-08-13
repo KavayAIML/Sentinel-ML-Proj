@@ -1,9 +1,8 @@
 # SentinelML
-
-Project scaffold for a machine learning repository.
+SentinelML is an end-to-end machine learning system for predictive maintenance.
+SentinelML predicts whether a machine is likely to experience a failure based on its operating conditions and machine measurements.
 
 ## Structure
-
 - `data/raw/` — raw input datasets
 - `data/processed/` — cleaned, feature-ready datasets
 - `notebooks/` — exploratory analysis and model experiments
@@ -15,19 +14,15 @@ Project scaffold for a machine learning repository.
 - `reports/` — results, analysis reports, and documentation
 - `configs/` — configuration, parameters, and environment settings
 
-## Setup
+## Project Goal
+The project aims to build a complete ML pipeline covering:
+- Data understanding and preprocessing
+- Exploratory data analysis
+- Feature engineering
+- Baseline and ensemble models
+- Model evaluation and threshold optimization
+- Model interpretability using feature importance and SHAP
+- Production API
+- Interactive dashboard
+- Dockerized deployment
 
-Create a local environment:
-
-```bash
-cd SentinelML
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-```
-
-## Notes
-
-- Do not commit `.venv/` or large data files.
-- Use `data/raw/` for original datasets and `data/processed/` for cleaned versions.
-- Add notebooks under `notebooks/` for experiments and reporting.
